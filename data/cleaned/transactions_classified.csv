@@ -1,0 +1,533 @@
+transaction_id,account_id,transaction_date,transaction_time,transaction_type,transaction_amount,transaction_mode,merchant_name,transaction_location,transaction_status,record_status
+TXN000007,ACC00009,2025-10-08,16:14:06,Debit,38781.12,IMPS,BookMyShow,New Delhi,Success,Valid
+TXN000489,ACC00051,2025-03-27,02:22:37,Debit,42686.01,IMPS,DMart,Pune,Success,Valid
+TXN000105,ACC00022,2025-01-27,04:36:54,Credit,2953.76,IMPS,BookMyShow,Pune,Success,Valid
+TXN000487,ACC00046,2025-09-29,06:56:00,Debit,285.16,ATM,Airtel Payments,Chennai,Failed,Valid
+TXN000449,ACC00006,2025-04-14,22:50:11,Debit,26817.64,NEFT,Croma Retail,Bengaluru,Success,Valid
+TXN000223,ACC00007,2025-09-26,22:54:07,Credit,30664.64,UPI,Salary Credit,Bengaluru,Pending,Valid
+TXN000238,ACC00018,2025-03-31,15:12:53,Debit,44873.01,IMPS,Swiggy,Mumbai,Failed,Valid
+TXN000434,ACC00007,2025-06-13,09:30:26,Debit,15447.19,IMPS,Zomato,Vijayawada,Success,Valid
+TXN000348,ACC00025,2025-03-14,21:01:24,Debit,18698.71,IMPS,Airtel Payments,Bengaluru,Success,Valid
+TXN000073,ACC00039,2025-11-16,14:28:18,Debit,14852.59,Card,Croma Retail,Hyderabad,Success,Valid
+TXN000474,ACC00055,2025-06-01,09:26:43,Credit,1685.82,Card,BookMyShow,Chennai,Success,Valid
+TXN000275,ACC00018,2025-01-08,07:42:42,Debit,5367.5,IMPS,BookMyShow,Chennai,Success,Valid
+TXN000074,ACC00022,2025-06-12,22:49:15,Credit,27823.93,ATM,Swiggy,New Delhi,Success,Valid
+TXN000439,ACC00009,2025-03-20,01:59:04,Debit,19299.51,NEFT,Swiggy,Mumbai,Success,Valid
+TXN000071,ACC00056,2025-02-21,16:01:51,Debit,40978.83,UPI,Reliance Fresh,Vijayawada,Success,Valid
+TXN000246,ACC00003,2025-05-14,23:47:59,Debit,10709.99,UPI,BookMyShow,Mumbai,Success,Valid
+TXN000229,ACC00046,2025-06-12,17:28:08,Debit,42023.15,NEFT,Reliance Fresh,New Delhi,Success,Valid
+TXN000011,ACC00051,2025-04-20,02:20:18,Credit,0.0,UPI,Reliance Fresh,Chennai,Success,Invalid
+TXN000350,ACC00041,2025-09-07,11:54:58,Debit,34858.67,UPI,Croma Retail,Mumbai,Success,Valid
+TXN000363,ACC00037,2025-08-14,12:47:10,Debit,33697.27,IMPS,Airtel Payments,Mumbai,Pending,Valid
+TXN000292,ACC00015,2025-09-13,15:47:53,Debit,43982.08,UPI,BigBasket,Visakhapatnam,Success,Valid
+TXN000003,ACC00020,2025-07-16,17:59:59,Credit,29557.0,UPI,Salary Credit,Bengaluru,Success,Valid
+TXN000302,ACC00056,2025-02-16,00:11:20,Debit,16260.3,NEFT,Uber India,Bengaluru,Success,Valid
+TXN000087,ACC00027,2025-03-09,03:16:53,Debit,33661.89,ATM,Apollo Pharmacy,Chennai,Success,Valid
+TXN000355,ACC00051,2025-08-22,00:01:28,Credit,31017.78,ATM,Salary Credit,New Delhi,Pending,Valid
+TXN000438,ACC00043,2025-12-05,10:14:59,Debit,4406.62,IMPS,Flipkart,Mumbai,Success,Valid
+TXN000091,ACC00020,2025-02-16,14:21:57,Debit,24192.1,IMPS,DMart,Pune,Success,Valid
+TXN000322,ACC00028,2025-03-14,12:40:56,Debit,20544.44,ATM,Apollo Pharmacy,Mumbai,Success,Valid
+TXN000041,ACC00042,2025-09-03,16:02:13,Debit,43450.84,NEFT,Amazon India,Mumbai,Success,Valid
+TXN000447,ACC00026,2025-01-18,18:16:51,Debit,42721.54,IMPS,Zomato,Vijayawada,Success,Valid
+TXN000421,ACC00002,2025-06-24,06:27:40,Debit,1083.89,Card,Swiggy,Vijayawada,Success,Valid
+TXN000156,ACC00040,2025-07-08,20:46:00,Credit,35037.77,Card,DMart,Hyderabad,Success,Valid
+TXN000185,ACC00036,2025-08-16,02:47:57,Debit,16576.05,NEFT,Reliance Fresh,New Delhi,Failed,Valid
+TXN000178,ACC99905,2025-08-09,21:56:04,Debit,13290.11,UPI,Reliance Fresh,Bengaluru,Success,Invalid
+TXN000077,,2025-07-03,13:38:51,Credit,23949.37,Card,Salary Credit,Vijayawada,Success,Incomplete
+TXN000383,ACC00053,2025-01-24,17:10:35,Debit,41418.17,ATM,IRCTC,Visakhapatnam,Success,Valid
+TXN000477,ACC00061,2025-10-14,06:39:55,Debit,4109.56,NEFT,Airtel Payments,Chennai,Success,Valid
+TXN000186,ACC00031,2025-05-08,04:07:49,Debit,8453.56,Card,BookMyShow,Hyderabad,Pending,Valid
+TXN000031,ACC00003,2025-06-24,10:10:55,Debit,555.79,ATM,Reliance Fresh,Bengaluru,Success,Valid
+TXN000079,ACC00030,2025-09-12,21:13:55,Debit,20805.63,NEFT,Flipkart,Mumbai,Success,Valid
+TXN000168,ACC00003,2025-04-06,03:07:01,Debit,42907.83,Card,Zomato,Visakhapatnam,Success,Valid
+TXN000056,ACC00043,2025-07-29,12:08:07,Debit,4796.53,ATM,Airtel Payments,Pune,Pending,Valid
+TXN000010,ACC00059,2025-06-13,19:39:58,Debit,6872.3,IMPS,Amazon India,Vijayawada,Success,Valid
+TXN000085,ACC00037,2025-11-07,12:49:39,Debit,-8636.93,NEFT,Airtel Payments,Vijayawada,Success,Invalid
+TXN000174,ACC00063,2025-06-08,18:45:52,Credit,21355.65,UPI,Reliance Fresh,Chennai,Success,Valid
+TXN000500,ACC00020,2025-01-02,00:27:51,Debit,37601.92,IMPS,Zomato,Vijayawada,Success,Valid
+TXN000303,ACC00063,2025-03-09,03:10:42,Debit,20253.08,Card,IRCTC,Hyderabad,Success,Valid
+TXN000138,ACC00004,2025-11-18,11:30:36,Debit,3166.05,IMPS,Uber India,New Delhi,Success,Valid
+TXN000339,ACC99901,2025-10-09,18:35:52,Debit,5227.88,Card,BigBasket,Pune,Success,Invalid
+TXN000193,ACC00037,2025-11-10,03:08:20,Debit,17977.38,IMPS,DMart,Hyderabad,Pending,Valid
+TXN000078,ACC00041,2025-03-29,06:22:26,Debit,39200.7,Card,BigBasket,Chennai,Success,Valid
+TXN000417,ACC00015,2025-05-02,21:34:22,Debit,33240.92,NEFT,HPCL Fuel,Visakhapatnam,Failed,Valid
+TXN000007,ACC00009,2025-10-08,16:14:06,Debit,38781.12,IMPS,BookMyShow,New Delhi,Success,Invalid
+TXN000149,ACC00001,2025-11-01,03:05:04,Debit,17012.9,NEFT,Reliance Fresh,Vijayawada,Failed,Valid
+TXN000083,ACC00011,2025-10-22,10:46:20,Debit,44009.71,IMPS,Swiggy,New Delhi,Success,Valid
+TXN000248,ACC00006,2025-07-08,22:22:40,Debit,43085.49,IMPS,Flipkart,Vijayawada,Success,Valid
+TXN000102,ACC00045,2025-04-30,11:57:44,Debit,40533.84,UPI,HPCL Fuel,New Delhi,Success,Valid
+TXN000362,ACC00060,2025-03-10,23:21:32,Debit,23919.82,UPI,Zomato,Vijayawada,Success,Valid
+TXN000181,ACC00060,2025-05-21,23:16:56,Debit,30236.16,IMPS,Zomato,Pune,Success,Valid
+TXN000408,ACC00039,2025-05-24,16:14:19,Debit,27673.39,Card,Swiggy,Chennai,Success,Valid
+TXN000051,ACC00013,2025-08-13,04:31:39,Credit,18172.63,NEFT,BookMyShow,Mumbai,Success,Valid
+TXN000451,ACC00020,2025-11-16,21:23:34,Credit,6818.94,Card,Salary Credit,Bengaluru,Success,Valid
+TXN000462,ACC00008,2025-01-26,13:07:15,Debit,16639.0,IMPS,DMart,Hyderabad,Success,Valid
+TXN000501,ACC00001,2025-11-15,14:30:00,Debit,1946.65,UPI,Swiggy,Hyderabad,Success,Valid
+TXN000361,ACC00029,2025-02-22,03:45:26,Debit,39656.41,ATM,Apollo Pharmacy,Hyderabad,Success,Valid
+TXN000427,ACC00044,2025-11-05,11:35:09,Debit,25493.21,IMPS,Airtel Payments,Vijayawada,Success,Valid
+TXN000369,ACC00055,2025-09-28,00:26:21,Debit,6026.03,Card,Apollo Pharmacy,Hyderabad,Success,Valid
+TXN000076,ACC00023,2025-03-27,10:54:11,Debit,14664.42,UPI,Swiggy,New Delhi,Success,Valid
+TXN000210,ACC00052,2025-09-13,11:14:01,Credit,42540.95,Card,Salary Credit,Mumbai,Success,Valid
+TXN000159,ACC00020,2025-08-19,18:41:26,Debit,19742.52,ATM,Croma Retail,Mumbai,Success,Valid
+TXN000291,ACC00056,2025-07-27,13:48:30,Credit,28689.99,ATM,Swiggy,Bengaluru,Success,Valid
+TXN000069,ACC00030,2025-07-30,01:35:20,Debit,21336.63,IMPS,BookMyShow,Hyderabad,Success,Valid
+TXN000090,ACC00013,2025-02-08,05:07:29,Debit,30466.94,IMPS,Croma Retail,Pune,Failed,Valid
+TXN000064,ACC00012,2025-08-01,17:34:02,Credit,24851.8,IMPS,Salary Credit,Chennai,Success,Valid
+TXN000424,,2025-11-29,11:33:06,Debit,43596.56,Card,BookMyShow,Pune,Success,Incomplete
+TXN000441,ACC00008,2025-08-31,04:12:19,Debit,17946.28,IMPS,HPCL Fuel,New Delhi,Success,Valid
+TXN000080,ACC00045,2025-05-11,00:20:31,Credit,24642.26,UPI,Airtel Payments,Mumbai,Pending,Valid
+TXN000205,ACC00050,2025-04-15,12:23:09,Debit,38780.68,NEFT,Apollo Pharmacy,Pune,Success,Valid
+TXN000034,ACC00058,2025-12-06,21:10:25,Debit,24950.94,NEFT,Uber India,Hyderabad,Success,Valid
+TXN000228,ACC00011,2025-10-13,10:52:04,Debit,34725.72,ATM,DMart,Mumbai,Success,Valid
+TXN000189,ACC00045,2025-03-30,16:12:21,Debit,30718.62,NEFT,HPCL Fuel,Pune,Success,Valid
+TXN000001,ACC00054,2025-05-01,11:18:07,Debit,9040.93,UPI,HPCL Fuel,Visakhapatnam,Success,Valid
+TXN000012,ACC00004,2025-08-04,14:10:49,Debit,39641.48,Card,Croma Retail,Hyderabad,Success,Valid
+TXN000258,ACC00038,2025-07-15,16:19:50,Credit,30754.59,Card,Salary Credit,Vijayawada,Success,Valid
+TXN000023,ACC00031,2025-06-09,03:56:08,Debit,25953.27,IMPS,DMart,Hyderabad,Success,Valid
+TXN000187,ACC00045,2025-10-15,04:17:00,Debit,11787.01,IMPS,HPCL Fuel,Chennai,Success,Valid
+TXN000132,ACC00047,2025-11-13,16:45:05,Debit,19708.36,UPI,Zomato,Chennai,Failed,Valid
+TXN000335,ACC00061,2025-04-06,11:27:12,Credit,16220.86,UPI,Croma Retail,Mumbai,Success,Valid
+TXN000133,ACC00022,2025-08-12,21:26:24,Credit,39186.55,NEFT,IRCTC,Chennai,Success,Valid
+TXN000125,ACC00021,2025-06-26,15:39:09,Debit,30551.98,Card,DMart,Mumbai,Success,Valid
+TXN000150,ACC00003,2025-12-10,19:09:55,Debit,30203.48,Card,Airtel Payments,Pune,Success,Valid
+TXN000019,ACC00041,2025-02-11,17:07:24,Debit,24319.92,NEFT,BookMyShow,Chennai,Success,Valid
+TXN000512,ACC00001,2025-11-15,14:32:12,Debit,781.32,UPI,Swiggy,Hyderabad,Success,Valid
+TXN000297,ACC00043,2025-02-20,15:54:50,Debit,3513.22,Card,Croma Retail,Hyderabad,Success,Valid
+TXN000016,ACC00018,2025-07-21,21:33:00,Debit,28959.46,ATM,Zomato,Mumbai,Success,Valid
+TXN000118,ACC00032,2025-02-28,10:08:32,Debit,19367.15,Card,HPCL Fuel,Visakhapatnam,Success,Valid
+TXN000040,ACC00027,2025-03-06,23:13:26,Credit,650.72,NEFT,Salary Credit,Mumbai,Success,Valid
+TXN000488,ACC00001,2025-06-26,11:21:46,Debit,17321.42,Card,Zomato,New Delhi,Success,Valid
+TXN000266,ACC00026,2025-10-23,21:46:10,Debit,13649.22,ATM,Flipkart,Chennai,Success,Valid
+TXN000047,ACC00023,2025-03-30,20:05:50,Debit,220.14,IMPS,Amazon India,Mumbai,Failed,Valid
+TXN000094,ACC00060,2025-06-04,23:38:17,Credit,2136.07,UPI,Salary Credit,New Delhi,Success,Valid
+TXN000486,ACC00027,2025-01-03,01:22:24,Debit,16852.25,UPI,BookMyShow,Pune,Success,Valid
+TXN000177,ACC00052,2025-09-12,13:22:28,Debit,3809.26,IMPS,HPCL Fuel,Bengaluru,Success,Valid
+TXN000305,ACC00032,2025-07-17,00:26:57,Debit,17512.2,UPI,IRCTC,Chennai,Success,Valid
+TXN000200,ACC00036,2025-03-29,23:59:01,Debit,41584.44,UPI,Croma Retail,Visakhapatnam,Success,Valid
+TXN000382,ACC00035,2025-04-27,18:31:32,Debit,38655.14,UPI,Swiggy,Chennai,Success,Valid
+TXN000504,ACC00001,2025-11-15,14:30:36,Debit,1553.14,UPI,Swiggy,Hyderabad,Success,Valid
+TXN000299,ACC00013,2025-07-02,20:08:07,Credit,26405.79,IMPS,Airtel Payments,Bengaluru,Success,Valid
+TXN000404,ACC00064,2025-11-19,23:28:20,Debit,26416.73,UPI,BigBasket,Visakhapatnam,Success,Valid
+TXN000448,ACC00050,2025-03-27,07:42:52,Debit,2016.15,UPI,Amazon India,Hyderabad,Failed,Valid
+TXN000312,ACC00015,2025-05-30,23:02:35,Credit,10984.85,IMPS,HPCL Fuel,New Delhi,Success,Valid
+TXN000141,ACC00001,2025-11-11,21:37:47,Credit,42944.99,UPI,Reliance Fresh,Mumbai,Success,Valid
+TXN000355,ACC00051,2025-08-22,00:01:28,Credit,31017.78,ATM,Salary Credit,New Delhi,Pending,Invalid
+TXN000342,ACC00041,2025-03-02,08:37:36,Debit,33218.82,NEFT,HPCL Fuel,Hyderabad,Success,Valid
+TXN000376,ACC00039,2025-08-21,22:17:34,Debit,30006.97,ATM,DMart,Bengaluru,Success,Valid
+TXN000070,ACC00052,2025-12-06,23:44:21,Debit,43420.62,ATM,Uber India,Pune,Success,Valid
+TXN000374,ACC00053,2025-10-02,11:53:47,Credit,37570.24,UPI,HPCL Fuel,New Delhi,Success,Valid
+TXN000498,ACC00029,2025-09-25,07:20:33,Debit,18498.05,ATM,BookMyShow,Visakhapatnam,Success,Valid
+TXN000183,ACC00061,2025-03-06,02:26:52,Debit,29067.81,NEFT,HPCL Fuel,Hyderabad,Success,Valid
+TXN000272,ACC00010,2025-06-19,23:32:45,Debit,38136.29,UPI,Uber India,Chennai,Success,Valid
+TXN000127,ACC00028,2025-01-04,07:26:34,Debit,34553.99,NEFT,Flipkart,New Delhi,Success,Valid
+TXN000419,ACC00048,2025-03-31,17:51:00,Debit,2621.94,Card,Zomato,Chennai,Success,Valid
+TXN000443,ACC00010,2025-08-17,01:37:28,Debit,20981.1,ATM,Uber India,New Delhi,Success,Valid
+TXN000349,ACC00037,2025-11-21,03:23:22,Credit,31292.19,NEFT,DMart,Mumbai,Success,Valid
+TXN000372,ACC00003,2025-09-17,10:25:50,Credit,3801.01,Card,IRCTC,Vijayawada,Success,Valid
+TXN000480,ACC00016,2025-08-30,07:04:59,Debit,30663.33,Card,Croma Retail,New Delhi,Success,Valid
+TXN000466,ACC00016,2025-11-28,08:11:45,Debit,29356.27,Card,DMart,Visakhapatnam,Success,Valid
+TXN000287,ACC00030,2025-01-09,19:16:00,Debit,43988.82,UPI,Reliance Fresh,Hyderabad,Success,Valid
+TXN000154,ACC00025,2025-11-16,06:01:37,Credit,16457.04,ATM,Salary Credit,Mumbai,Success,Valid
+TXN000155,ACC00029,2025-11-09,10:22:26,Credit,10838.67,IMPS,Salary Credit,Chennai,Pending,Valid
+TXN000371,ACC00026,2025-10-28,02:27:31,Debit,9786.86,UPI,DMart,Hyderabad,Failed,Valid
+TXN000288,ACC00032,2025-04-02,03:53:00,Debit,6785.5,ATM,Reliance Fresh,New Delhi,Success,Valid
+TXN000468,ACC00009,2025-05-10,22:08:56,Debit,43519.4,NEFT,BookMyShow,Hyderabad,Success,Valid
+TXN000508,ACC00001,2025-11-15,14:31:24,Debit,1575.28,UPI,Swiggy,Hyderabad,Success,Valid
+TXN000196,ACC00034,2025-03-08,15:45:04,Debit,5674.83,ATM,Croma Retail,New Delhi,Success,Valid
+TXN000418,ACC00007,2025-06-30,20:40:03,Debit,42681.75,IMPS,BigBasket,New Delhi,Success,Valid
+TXN000020,ACC00011,2025-11-29,02:29:53,Debit,1493.25,ATM,HPCL Fuel,Chennai,Success,Valid
+TXN000389,ACC00005,2025-10-30,17:57:00,Debit,40529.9,ATM,BookMyShow,Vijayawada,Failed,Valid
+TXN000057,ACC00061,2025-07-30,18:02:22,Debit,42539.19,Card,Airtel Payments,Visakhapatnam,Success,Valid
+TXN000212,ACC00032,2025-05-27,19:32:25,Debit,4926.62,ATM,Croma Retail,New Delhi,Success,Valid
+TXN000463,ACC00062,2025-11-22,04:30:36,Debit,16823.76,Card,Flipkart,Mumbai,Success,Valid
+TXN000405,ACC00065,2025-02-03,07:11:59,Credit,40738.0,NEFT,Zomato,Bengaluru,Success,Valid
+TXN000457,,2025-04-27,04:53:34,Debit,19995.67,NEFT,BookMyShow,New Delhi,Success,Incomplete
+TXN000366,ACC00013,2025-05-08,20:08:54,Debit,42363.44,UPI,HPCL Fuel,New Delhi,Success,Valid
+TXN000026,ACC00033,2025-09-17,23:34:34,Debit,38245.95,IMPS,Swiggy,Bengaluru,Failed,Valid
+TXN000273,ACC00021,2025-01-27,09:46:27,Credit,1875.69,UPI,BigBasket,Chennai,Success,Valid
+TXN000043,ACC00006,2025-03-18,20:29:32,Debit,44726.92,UPI,Zomato,Hyderabad,Success,Valid
+TXN000330,ACC00014,2025-05-15,17:49:17,Debit,-17549.9,IMPS,BigBasket,Bengaluru,Failed,Invalid
+TXN000481,ACC00020,2025-07-31,01:58:06,Debit,44656.42,NEFT,Amazon India,Hyderabad,Success,Valid
+TXN000197,ACC00059,2025-03-26,05:53:49,Debit,10223.62,Card,BookMyShow,New Delhi,Success,Valid
+TXN000300,ACC00005,2025-11-13,10:45:15,Debit,3400.45,NEFT,BookMyShow,Vijayawada,Success,Valid
+TXN000127,ACC00028,2025-01-04,07:26:34,Debit,34553.99,NEFT,Flipkart,New Delhi,Success,Invalid
+TXN000442,ACC00065,2025-02-16,23:22:10,Credit,39858.62,NEFT,Salary Credit,Vijayawada,Success,Valid
+TXN000354,ACC00015,2025-11-17,16:43:58,Debit,41831.54,ATM,Zomato,Mumbai,Success,Valid
+TXN000032,ACC00047,2025-05-04,14:47:51,Credit,31108.36,IMPS,Flipkart,Mumbai,Success,Valid
+TXN000114,ACC00020,2025-02-19,13:34:00,Debit,2793.15,Card,Reliance Fresh,Pune,Success,Valid
+TXN000173,ACC00043,2025-05-31,07:20:22,Debit,9056.2,UPI,HPCL Fuel,Pune,Success,Valid
+TXN000239,ACC00029,2025-04-06,10:32:21,Debit,13497.81,Card,Swiggy,Bengaluru,Success,Valid
+TXN000398,ACC00057,2025-07-28,04:23:45,Debit,9422.87,NEFT,HPCL Fuel,Mumbai,Success,Valid
+TXN000058,ACC00003,2025-08-21,03:12:22,Debit,14614.99,IMPS,DMart,Visakhapatnam,Success,Valid
+TXN000226,ACC00026,2025-10-15,11:50:04,Credit,43055.18,IMPS,Apollo Pharmacy,Pune,Success,Valid
+TXN000025,ACC00026,2025-10-17,01:29:43,Debit,19334.17,NEFT,Reliance Fresh,Bengaluru,Success,Valid
+TXN000018,ACC00011,2025-06-22,13:48:12,Debit,42809.06,IMPS,HPCL Fuel,New Delhi,Success,Valid
+TXN000209,ACC00021,2025-10-23,11:23:08,Debit,7254.47,Card,HPCL Fuel,Mumbai,Success,Valid
+TXN000067,ACC00006,2025-03-18,16:15:29,Credit,24881.09,Card,Salary Credit,Hyderabad,Success,Valid
+TXN000221,ACC00006,2025-06-19,03:59:26,Credit,40454.64,UPI,HPCL Fuel,Mumbai,Success,Valid
+TXN000406,ACC00040,2025-01-22,16:47:03,Debit,41593.51,IMPS,Amazon India,Hyderabad,Success,Valid
+TXN000245,ACC00006,2025-05-01,16:15:54,Debit,13657.37,Card,Apollo Pharmacy,Visakhapatnam,Pending,Valid
+TXN000377,ACC00034,2025-01-07,04:59:44,Debit,22388.94,NEFT,Amazon India,New Delhi,Success,Valid
+TXN000095,ACC00051,2025-09-10,04:13:40,Debit,39937.94,ATM,Flipkart,Hyderabad,Success,Valid
+TXN000119,ACC00014,2025-11-08,23:57:03,Debit,8200.68,NEFT,Swiggy,Pune,Failed,Valid
+TXN000232,ACC00015,2025-04-20,07:21:00,Debit,31358.09,ATM,Reliance Fresh,Bengaluru,Success,Valid
+TXN000024,ACC00036,2025-04-12,02:46:01,Debit,31403.97,NEFT,Zomato,Bengaluru,Failed,Valid
+TXN000450,ACC00024,2025-02-14,14:07:48,Credit,12501.42,IMPS,Croma Retail,Visakhapatnam,Pending,Valid
+TXN000282,ACC00059,2025-08-24,06:07:30,Debit,6384.14,Card,Amazon India,Mumbai,Success,Valid
+TXN000325,ACC00041,2025-11-28,03:58:00,Debit,11051.69,ATM,BookMyShow,Vijayawada,Success,Valid
+TXN000006,ACC00044,2025-12-08,19:20:16,Debit,-40125.02,Card,HPCL Fuel,Hyderabad,Success,Invalid
+TXN000117,ACC00034,2025-03-21,23:54:39,Credit,4959.01,Card,Salary Credit,Pune,Success,Valid
+TXN000046,ACC00008,2025-04-17,22:46:27,Debit,29753.22,ATM,DMart,Chennai,Success,Valid
+TXN000336,ACC00014,2025-03-11,07:06:00,Credit,29422.83,IMPS,Reliance Fresh,Mumbai,Success,Valid
+TXN000298,ACC00013,2025-06-17,01:04:43,Debit,44667.11,IMPS,HPCL Fuel,Chennai,Success,Valid
+TXN000017,ACC00007,2025-04-04,01:49:50,Debit,14798.13,IMPS,IRCTC,Pune,Success,Valid
+TXN000502,ACC00001,2025-11-15,14:30:12,Debit,937.98,UPI,Swiggy,Hyderabad,Success,Valid
+TXN000387,ACC00023,2025-06-09,11:54:59,Debit,20607.9,NEFT,Reliance Fresh,Chennai,Success,Valid
+TXN000004,ACC00036,2025-08-06,07:58:03,Debit,43112.68,Card,HPCL Fuel,Mumbai,Success,Valid
+TXN000290,ACC00065,2025-04-26,10:55:18,Debit,44626.19,UPI,Airtel Payments,Bengaluru,Success,Valid
+TXN000393,ACC00037,2025-04-29,18:55:00,Credit,20684.77,UPI,Apollo Pharmacy,Bengaluru,Success,Valid
+TXN000061,ACC00002,2025-08-13,17:38:52,Debit,43794.29,Card,Swiggy,Chennai,Success,Valid
+TXN000111,ACC00008,2025-02-28,23:50:14,Debit,20374.82,ATM,IRCTC,Hyderabad,Success,Valid
+TXN000375,ACC00030,2025-08-12,08:41:18,Debit,3970.95,IMPS,Flipkart,Bengaluru,Success,Valid
+TXN000347,ACC99907,2025-03-16,11:43:37,Debit,37975.65,IMPS,HPCL Fuel,Mumbai,Failed,Invalid
+TXN000030,ACC00005,2025-06-22,01:02:41,Credit,21990.99,NEFT,Amazon India,New Delhi,Success,Valid
+TXN000235,ACC00043,2025-12-15,05:00:18,Debit,44008.19,ATM,Reliance Fresh,Hyderabad,Success,Valid
+TXN000211,ACC00033,2025-05-04,07:49:59,Debit,2369.26,IMPS,Swiggy,Mumbai,Success,Valid
+TXN000027,ACC00043,2025-08-10,13:11:12,Credit,8008.55,Card,IRCTC,New Delhi,Success,Valid
+TXN000008,ACC00006,2025-05-07,23:12:59,Debit,35017.6,IMPS,HPCL Fuel,Chennai,Success,Valid
+TXN000182,ACC00030,2025-09-20,05:49:00,Debit,38205.25,IMPS,Amazon India,Visakhapatnam,Success,Valid
+TXN000490,ACC00042,2025-08-11,04:52:16,Debit,16230.36,ATM,Uber India,Vijayawada,Success,Valid
+TXN000109,ACC00049,2025-02-11,11:43:39,Debit,5766.0,Card,Zomato,Pune,Success,Valid
+TXN000038,ACC00059,2025-02-21,07:04:03,Debit,16303.56,NEFT,Flipkart,Visakhapatnam,Success,Valid
+TXN000158,ACC00059,2025-10-11,03:44:06,Debit,3865.99,ATM,DMart,New Delhi,Success,Valid
+TXN000506,ACC00001,2025-11-15,14:31:00,Debit,746.23,UPI,Swiggy,Hyderabad,Success,Valid
+TXN000119,ACC00014,2025-11-08,23:57:03,Debit,8200.68,NEFT,Swiggy,Pune,Failed,Invalid
+TXN000115,ACC00022,2025-12-10,04:27:00,Credit,29973.79,IMPS,Salary Credit,Visakhapatnam,Success,Valid
+TXN000281,ACC00029,2025-09-13,20:02:53,Debit,34374.89,IMPS,DMart,Mumbai,Success,Valid
+TXN000204,ACC00013,2025-08-21,02:39:24,Debit,19838.29,IMPS,Amazon India,Mumbai,Success,Valid
+TXN000176,ACC00035,2025-07-08,15:54:32,Credit,15322.74,ATM,IRCTC,Mumbai,Success,Valid
+TXN000219,ACC00062,2025-11-10,11:35:50,Debit,44578.65,NEFT,IRCTC,Pune,Failed,Valid
+TXN000465,ACC00033,2025-05-26,00:59:57,Credit,38436.58,ATM,Salary Credit,Chennai,Success,Valid
+TXN000145,ACC00038,2025-09-26,19:01:57,Debit,16841.05,NEFT,Apollo Pharmacy,Hyderabad,Success,Valid
+TXN000195,ACC00044,2025-08-27,18:50:11,Debit,39520.41,Card,Amazon India,Vijayawada,Success,Valid
+TXN000400,ACC00020,2025-04-21,11:56:04,Debit,32030.97,NEFT,Zomato,Hyderabad,Failed,Valid
+TXN000412,ACC00059,2025-10-06,17:38:47,Debit,22657.46,IMPS,BigBasket,New Delhi,Success,Valid
+TXN000230,ACC00045,2025-03-04,20:52:46,Credit,36845.15,ATM,IRCTC,New Delhi,Success,Valid
+TXN000251,ACC00055,2025-10-16,04:05:07,Debit,24689.45,Card,Croma Retail,Chennai,Success,Valid
+TXN000262,ACC00007,2025-04-07,04:06:30,Debit,29742.88,Card,HPCL Fuel,Visakhapatnam,Failed,Valid
+TXN000482,ACC00052,2025-10-19,16:39:34,Debit,38821.49,ATM,Apollo Pharmacy,Bengaluru,Success,Valid
+TXN000142,ACC00016,2025-10-20,23:43:57,Debit,27264.76,Card,Apollo Pharmacy,Vijayawada,Success,Valid
+TXN000396,ACC00055,2025-06-12,16:29:03,Debit,3453.47,ATM,Flipkart,Vijayawada,Success,Valid
+TXN000068,ACC00015,2025-08-22,11:42:56,Debit,10822.37,IMPS,BookMyShow,Chennai,Pending,Valid
+TXN000294,ACC00041,2025-02-04,11:27:00,Debit,26457.92,IMPS,Flipkart,Bengaluru,Success,Valid
+TXN000169,ACC00008,2025-07-19,17:07:01,Debit,17470.97,NEFT,Airtel Payments,New Delhi,Success,Valid
+TXN000189,ACC00045,2025-03-30,16:12:21,Debit,30718.62,NEFT,HPCL Fuel,Pune,Success,Invalid
+TXN000505,ACC00001,2025-11-15,14:30:48,Debit,568.67,UPI,Swiggy,Hyderabad,Success,Valid
+TXN000407,ACC00034,2025-09-12,01:04:24,Credit,15992.05,ATM,Amazon India,New Delhi,Success,Valid
+TXN000249,ACC00038,2025-08-21,22:03:15,Debit,31617.14,IMPS,IRCTC,Chennai,Success,Valid
+TXN000194,ACC00057,2025-07-29,20:55:53,Debit,43759.85,UPI,Amazon India,Mumbai,Success,Valid
+TXN000082,ACC00003,2025-06-04,07:15:11,Credit,10750.54,Card,Zomato,Pune,Success,Valid
+TXN000110,ACC00013,2025-07-15,21:45:01,Debit,22799.24,IMPS,Uber India,Bengaluru,Success,Valid
+TXN000479,ACC00027,2025-03-02,17:07:54,Debit,-28584.41,Card,Croma Retail,Bengaluru,Success,Invalid
+TXN000146,ACC00060,2025-07-29,12:19:10,Debit,28426.81,NEFT,HPCL Fuel,Bengaluru,Success,Valid
+TXN000093,ACC00064,2025-01-13,22:33:25,Debit,10039.39,UPI,BigBasket,Mumbai,Success,Valid
+TXN000153,ACC00033,2025-12-05,12:15:40,Debit,17014.72,ATM,BigBasket,Vijayawada,Pending,Valid
+TXN000256,ACC00050,2025-08-05,12:32:38,Debit,44736.15,UPI,Reliance Fresh,Mumbai,Success,Valid
+TXN000426,ACC00059,2025-04-01,00:03:55,Credit,43436.76,UPI,HPCL Fuel,Vijayawada,Success,Valid
+TXN000473,ACC00035,2025-11-04,14:42:45,Debit,6382.83,UPI,Airtel Payments,Mumbai,Success,Valid
+TXN000470,ACC00045,2025-10-27,03:43:30,Debit,44974.38,NEFT,Reliance Fresh,New Delhi,Success,Valid
+TXN000084,ACC00048,2025-01-05,20:36:17,Debit,33558.23,NEFT,BigBasket,Chennai,Success,Valid
+TXN000104,ACC00032,2025-01-08,13:02:35,Debit,14637.34,ATM,BigBasket,New Delhi,Pending,Valid
+TXN000166,ACC00044,2025-11-02,19:31:01,Debit,23240.37,ATM,Airtel Payments,Vijayawada,Success,Valid
+TXN000164,ACC00058,2025-10-08,22:10:07,Credit,13035.76,NEFT,Salary Credit,Bengaluru,Success,Valid
+TXN000200,ACC00036,2025-03-29,23:59:01,Debit,41584.44,UPI,Croma Retail,Visakhapatnam,Success,Invalid
+TXN000308,ACC00040,2025-06-03,17:37:00,Debit,11401.32,ATM,Apollo Pharmacy,Mumbai,Success,Valid
+TXN000075,ACC00020,2025-04-27,03:17:26,Credit,28555.28,UPI,HPCL Fuel,Mumbai,Success,Valid
+TXN000334,ACC00017,2025-09-07,23:08:16,Debit,7592.26,NEFT,Reliance Fresh,Vijayawada,Success,Valid
+TXN000250,ACC00024,2025-05-07,21:41:34,Debit,20158.98,NEFT,Reliance Fresh,Bengaluru,Success,Valid
+TXN000509,ACC00001,2025-11-15,14:31:36,Debit,1582.34,UPI,Swiggy,Hyderabad,Success,Valid
+TXN000120,ACC00006,2025-06-29,00:13:20,Debit,6531.99,IMPS,Croma Retail,Bengaluru,Success,Valid
+TXN000440,ACC00043,2025-04-13,03:31:52,Debit,7770.37,NEFT,Flipkart,Bengaluru,Success,Valid
+TXN000323,ACC00056,2025-06-28,17:20:11,Debit,32517.53,IMPS,Uber India,Pune,Success,Valid
+TXN000276,ACC00033,2025-11-06,07:26:45,Credit,14540.51,NEFT,Reliance Fresh,Hyderabad,Success,Valid
+TXN000384,ACC00049,2025-10-11,23:52:24,Credit,11247.02,NEFT,Salary Credit,New Delhi,Success,Valid
+TXN000433,ACC00010,2025-03-25,16:25:00,Debit,38074.74,NEFT,HPCL Fuel,Visakhapatnam,Success,Valid
+TXN000395,ACC00015,2025-05-02,10:37:10,Debit,14243.9,IMPS,Croma Retail,Pune,Success,Valid
+TXN000510,ACC00001,2025-11-15,14:31:48,Debit,660.44,UPI,Swiggy,Hyderabad,Success,Valid
+TXN000269,ACC00061,2025-08-02,14:51:51,Debit,17003.06,Card,DMart,Mumbai,Success,Valid
+TXN000319,ACC00037,2025-06-19,15:40:20,Debit,4527.43,ATM,Swiggy,Chennai,Success,Valid
+TXN000415,ACC00014,2025-02-21,09:01:27,Debit,24062.66,UPI,DMart,Chennai,Success,Valid
+TXN000435,ACC00064,2025-02-08,19:55:02,Debit,-26771.97,Card,Apollo Pharmacy,Mumbai,Success,Invalid
+TXN000037,ACC00045,2025-04-09,07:52:41,Credit,26572.45,Card,Salary Credit,New Delhi,Success,Valid
+TXN000140,ACC00060,2025-08-20,01:22:09,Debit,37443.18,UPI,Apollo Pharmacy,Bengaluru,Success,Valid
+TXN000254,ACC00059,2025-03-09,18:41:12,Credit,-25189.99,NEFT,Swiggy,Visakhapatnam,Pending,Invalid
+TXN000326,ACC00031,2025-06-19,20:23:00,Credit,35919.23,ATM,Flipkart,Vijayawada,Success,Valid
+TXN000060,ACC00036,2025-11-17,16:05:39,Debit,12090.83,ATM,Flipkart,New Delhi,Failed,Valid
+TXN000112,ACC00037,2025-06-23,16:30:41,Credit,14133.42,NEFT,Zomato,New Delhi,Success,Valid
+TXN000285,ACC00013,2025-01-05,07:57:48,Credit,27840.8,Card,Salary Credit,Mumbai,Success,Valid
+TXN000278,ACC00045,2025-08-27,03:35:24,Credit,41153.44,NEFT,Apollo Pharmacy,Pune,Success,Valid
+TXN000263,ACC00034,2025-05-04,07:30:11,Debit,26768.09,IMPS,Zomato,Visakhapatnam,Success,Valid
+TXN000391,ACC00009,2025-01-01,23:55:54,Credit,13907.23,ATM,BookMyShow,Chennai,Success,Valid
+TXN000151,ACC00015,2025-01-10,13:12:06,Debit,42807.5,NEFT,Amazon India,Mumbai,Success,Valid
+TXN000267,ACC00054,2025-07-31,10:56:27,Debit,25096.64,Card,Swiggy,Vijayawada,Success,Valid
+TXN000413,ACC00010,2025-04-03,00:56:56,Debit,9934.01,NEFT,BigBasket,Visakhapatnam,Success,Valid
+TXN000039,ACC00063,2025-10-01,04:36:31,Debit,-43845.84,Card,Swiggy,New Delhi,Failed,Invalid
+TXN000343,ACC00034,2025-03-26,22:26:00,Debit,9377.22,ATM,HPCL Fuel,Visakhapatnam,Success,Valid
+TXN000199,ACC00029,2025-11-17,11:01:31,Debit,28880.34,Card,Reliance Fresh,Vijayawada,Success,Valid
+TXN000279,ACC00028,2025-07-31,01:39:52,Debit,6651.93,NEFT,BookMyShow,Hyderabad,Success,Valid
+TXN000147,ACC00053,2025-06-18,03:26:27,Credit,32595.64,Card,Salary Credit,Vijayawada,Success,Valid
+TXN000425,ACC00012,2025-04-25,21:26:00,Debit,13876.36,NEFT,IRCTC,Vijayawada,Success,Valid
+TXN000148,ACC00061,2025-06-20,02:58:02,Debit,14029.41,IMPS,Apollo Pharmacy,Vijayawada,Success,Valid
+TXN000332,ACC00055,2025-12-11,04:52:36,Debit,10811.92,UPI,Zomato,Vijayawada,Success,Valid
+TXN000031,ACC00003,2025-06-24,10:10:55,Debit,555.79,ATM,Reliance Fresh,Bengaluru,Success,Invalid
+TXN000124,ACC00041,2025-08-15,15:26:16,Credit,-12365.19,Card,IRCTC,Bengaluru,Success,Invalid
+TXN000399,ACC00040,2025-05-16,04:21:57,Debit,36361.1,NEFT,Amazon India,Visakhapatnam,Success,Valid
+TXN000097,ACC00060,2025-09-08,22:24:54,Credit,1568.96,NEFT,DMart,Chennai,Success,Valid
+TXN000144,ACC00052,2025-09-16,23:31:29,Debit,11223.69,IMPS,Swiggy,Mumbai,Success,Valid
+TXN000240,ACC00055,2025-06-21,10:21:38,Credit,23641.9,ATM,Reliance Fresh,Mumbai,Success,Valid
+TXN000507,ACC00001,2025-11-15,14:31:12,Debit,710.67,UPI,Swiggy,Hyderabad,Success,Valid
+TXN000098,ACC00064,2025-08-16,16:11:27,Debit,16384.6,NEFT,Croma Retail,Pune,Pending,Valid
+TXN000496,ACC00058,2025-11-15,22:03:01,Debit,37396.31,UPI,IRCTC,Bengaluru,Success,Valid
+TXN000423,ACC00062,2025-06-22,10:59:00,Debit,43916.14,IMPS,Amazon India,Mumbai,Success,Valid
+TXN000123,ACC00031,2025-01-27,05:39:52,Debit,27840.93,UPI,HPCL Fuel,New Delhi,Success,Valid
+TXN000184,ACC00013,2025-10-18,01:10:44,Debit,20301.52,NEFT,Airtel Payments,Pune,Success,Valid
+TXN000203,ACC00024,2025-11-25,10:59:56,Credit,36349.98,IMPS,Salary Credit,New Delhi,Success,Valid
+TXN000247,,2025-06-07,05:48:54,Credit,34665.86,UPI,BookMyShow,New Delhi,Success,Incomplete
+TXN000341,ACC00049,2025-01-17,16:22:27,Debit,38812.76,UPI,Apollo Pharmacy,Mumbai,Pending,Valid
+TXN000321,ACC00055,2025-06-26,00:53:39,Credit,18777.3,UPI,Salary Credit,Bengaluru,Success,Valid
+TXN000381,ACC00062,2025-07-08,05:43:38,Debit,4720.43,Card,HPCL Fuel,Bengaluru,Success,Valid
+TXN000324,ACC00016,2025-02-04,10:55:56,Debit,32013.98,UPI,HPCL Fuel,Pune,Success,Valid
+TXN000429,ACC00006,2025-12-10,23:16:08,Debit,611.66,ATM,Uber India,Chennai,Success,Valid
+TXN000306,ACC00001,2025-10-20,18:58:22,Debit,17194.87,ATM,Airtel Payments,New Delhi,Success,Valid
+TXN000126,ACC00051,2025-09-27,11:13:45,Debit,17847.33,Card,Flipkart,Visakhapatnam,Success,Valid
+TXN000357,ACC00015,2025-12-07,23:37:34,Debit,17895.74,NEFT,Swiggy,Chennai,Success,Valid
+TXN000224,ACC00005,2025-04-08,00:41:22,Credit,6899.26,ATM,Salary Credit,Hyderabad,Pending,Valid
+TXN000452,ACC00049,2025-02-24,20:29:12,Debit,12945.57,Card,HPCL Fuel,Pune,Success,Valid
+TXN000220,ACC00050,2025-09-17,18:33:29,Credit,21422.68,UPI,DMart,Pune,Success,Valid
+TXN000130,ACC00032,2025-07-23,01:32:24,Credit,41460.19,NEFT,Salary Credit,Hyderabad,Success,Valid
+TXN000454,ACC00006,2025-05-22,14:40:18,Debit,27428.62,IMPS,BigBasket,Visakhapatnam,Success,Valid
+TXN000311,ACC00034,2025-06-03,11:40:30,Debit,14206.83,IMPS,Uber India,Pune,Success,Valid
+TXN000356,ACC00056,2025-03-23,09:58:36,Debit,16283.55,UPI,Airtel Payments,Pune,Success,Valid
+TXN000409,ACC00015,2025-11-28,10:44:40,Credit,21608.49,UPI,Reliance Fresh,New Delhi,Success,Valid
+TXN000313,ACC00014,2025-07-21,13:17:23,Debit,9071.02,Card,BigBasket,Vijayawada,Success,Valid
+TXN000385,ACC00005,2025-02-09,20:48:32,Debit,-22641.64,UPI,Zomato,Vijayawada,Success,Invalid
+TXN000317,ACC00012,2025-10-26,14:35:34,Credit,43582.42,Card,HPCL Fuel,Bengaluru,Success,Valid
+TXN000295,ACC00052,2025-06-03,05:54:52,Debit,37575.81,IMPS,BigBasket,Pune,Success,Valid
+TXN000397,ACC00012,2025-10-27,03:58:03,Debit,7480.44,IMPS,Zomato,Pune,Success,Valid
+TXN000368,ACC00034,2025-09-11,14:02:58,Debit,22531.26,Card,Flipkart,Bengaluru,Success,Valid
+TXN000113,ACC00012,2025-07-11,05:33:26,Credit,37446.56,UPI,Salary Credit,Hyderabad,Success,Valid
+TXN000180,ACC00027,2025-08-16,12:47:57,Credit,39164.67,NEFT,Salary Credit,Hyderabad,Success,Valid
+TXN000333,ACC00003,2025-07-11,05:08:48,Credit,25908.79,IMPS,Amazon India,Vijayawada,Success,Valid
+TXN000430,ACC99911,2025-02-04,12:45:38,Debit,4950.75,UPI,HPCL Fuel,Visakhapatnam,Success,Invalid
+TXN000358,ACC00043,2025-08-08,23:51:55,Debit,4373.75,ATM,BookMyShow,Mumbai,Success,Valid
+TXN000315,ACC00040,2025-05-30,02:31:04,Credit,28536.79,ATM,Amazon India,New Delhi,Success,Valid
+TXN000152,ACC00035,2025-04-09,08:14:53,Debit,3564.71,UPI,Amazon India,Visakhapatnam,Failed,Valid
+TXN000453,ACC00046,2025-07-30,09:37:00,Credit,27442.4,UPI,BigBasket,Vijayawada,Success,Valid
+TXN000234,ACC00029,2025-11-23,08:28:00,Debit,18657.23,IMPS,Zomato,Bengaluru,Failed,Valid
+TXN000484,ACC00017,2025-05-21,07:37:24,Debit,34425.32,IMPS,BigBasket,Bengaluru,Pending,Valid
+TXN000337,ACC00033,2025-08-01,16:09:00,Credit,25486.36,ATM,Salary Credit,New Delhi,Success,Valid
+TXN000165,ACC00048,2025-01-25,08:40:52,Credit,-20624.4,UPI,BigBasket,Mumbai,Success,Invalid
+TXN000318,ACC00056,2025-02-25,09:02:00,Debit,29150.29,UPI,Amazon India,Hyderabad,Success,Valid
+TXN000137,ACC00051,2025-11-18,17:59:24,Credit,26118.12,Card,HPCL Fuel,Pune,Success,Valid
+TXN000198,ACC99909,2025-02-10,09:07:27,Debit,43040.19,NEFT,Airtel Payments,Vijayawada,Success,Invalid
+TXN000259,ACC00007,2025-12-01,12:39:42,Debit,-44678.82,IMPS,Amazon India,Vijayawada,Success,Invalid
+TXN000233,ACC00032,2025-11-12,21:21:00,Debit,2379.37,Card,Flipkart,Chennai,Success,Valid
+TXN000116,ACC00016,2025-05-28,21:51:36,Debit,4751.67,Card,Apollo Pharmacy,Chennai,Success,Valid
+TXN000121,ACC00010,2025-03-14,23:03:11,Debit,33600.42,ATM,Zomato,Hyderabad,Success,Valid
+TXN000378,ACC00027,2025-03-27,13:32:21,Debit,35172.47,NEFT,BookMyShow,Bengaluru,Success,Valid
+TXN000225,ACC00054,2025-09-14,22:15:47,Credit,32760.35,ATM,BookMyShow,Chennai,Success,Valid
+TXN000471,ACC00017,2025-06-02,03:56:09,Credit,44477.41,NEFT,Salary Credit,New Delhi,Pending,Valid
+TXN000365,ACC00005,2025-06-29,15:38:00,Debit,6378.38,NEFT,HPCL Fuel,Bengaluru,Success,Valid
+TXN000128,ACC99903,2025-06-17,04:22:06,Debit,33640.93,ATM,Uber India,Vijayawada,Success,Invalid
+TXN000050,ACC00036,2025-05-17,05:10:00,Debit,7549.93,NEFT,Swiggy,New Delhi,Success,Valid
+TXN000286,ACC99913,2025-04-12,17:45:44,Debit,23996.34,IMPS,Swiggy,Visakhapatnam,Success,Invalid
+TXN000469,ACC00033,2025-07-12,12:41:46,Credit,21054.74,Card,Salary Credit,Hyderabad,Success,Valid
+TXN000445,ACC00007,2025-12-09,12:31:01,Credit,10315.32,UPI,BigBasket,Hyderabad,Success,Valid
+TXN000108,ACC00011,2025-09-03,14:37:20,Credit,32086.82,IMPS,Uber India,Bengaluru,Success,Valid
+TXN000401,ACC00058,2025-09-20,01:46:56,Debit,36922.02,ATM,DMart,Visakhapatnam,Success,Valid
+TXN000353,ACC00061,2025-10-17,17:40:14,Debit,34325.21,UPI,Airtel Payments,Bengaluru,Success,Valid
+TXN000134,ACC00040,2025-06-20,06:07:17,Debit,28531.79,Card,Reliance Fresh,Chennai,Success,Valid
+TXN000394,ACC00048,2025-09-16,04:51:39,Credit,25595.15,IMPS,Salary Credit,Vijayawada,Success,Valid
+TXN000045,ACC00049,2025-06-02,21:25:39,Credit,27984.13,Card,Salary Credit,Bengaluru,Success,Valid
+TXN000499,ACC00011,2025-10-08,18:04:18,Debit,41997.28,NEFT,BookMyShow,Chennai,Success,Valid
+TXN000066,ACC00063,2025-09-17,09:43:38,Debit,32699.69,Card,DMart,Mumbai,Success,Valid
+TXN000284,ACC00063,2025-01-04,15:00:53,Debit,28418.5,UPI,Croma Retail,Vijayawada,Success,Valid
+TXN000086,ACC00015,2025-11-18,03:32:15,Debit,35508.61,UPI,DMart,Pune,Success,Valid
+TXN000243,ACC00046,2025-11-09,23:15:00,Credit,14823.91,IMPS,Reliance Fresh,Bengaluru,Success,Valid
+TXN000187,ACC00045,2025-10-15,04:17:00,Debit,11787.01,IMPS,HPCL Fuel,Chennai,Success,Invalid
+TXN000416,ACC00031,2025-10-22,14:08:31,Debit,44620.23,ATM,Croma Retail,Vijayawada,Success,Valid
+TXN000160,ACC00061,2025-06-28,00:58:15,Credit,22640.12,ATM,Salary Credit,Hyderabad,Success,Valid
+TXN000013,ACC00051,2025-09-02,00:12:52,Debit,33931.03,IMPS,DMart,Chennai,Success,Valid
+TXN000036,ACC00032,2025-04-29,04:23:34,Debit,5468.01,Card,Apollo Pharmacy,Vijayawada,Success,Valid
+TXN000029,ACC00030,2025-05-06,03:09:19,Debit,11049.47,IMPS,Uber India,Hyderabad,Success,Valid
+TXN000171,ACC00022,2025-03-10,01:36:51,Debit,15300.77,ATM,Reliance Fresh,Mumbai,Success,Valid
+TXN000143,ACC00036,2025-02-01,16:24:10,Debit,40470.79,NEFT,HPCL Fuel,Bengaluru,Success,Valid
+TXN000432,ACC00008,2025-10-07,13:39:57,Debit,21629.07,Card,Croma Retail,Chennai,Success,Valid
+TXN000370,ACC00009,2025-07-07,19:53:32,Debit,21248.56,UPI,HPCL Fuel,Visakhapatnam,Success,Valid
+TXN000222,,2025-05-16,23:52:09,Debit,2405.85,IMPS,BookMyShow,Vijayawada,Success,Incomplete
+TXN000096,ACC00058,2025-08-21,13:30:29,Credit,7038.08,IMPS,BookMyShow,Bengaluru,Success,Valid
+TXN000052,ACC00012,2025-08-13,02:55:43,Debit,33080.57,Card,IRCTC,New Delhi,Failed,Valid
+TXN000241,ACC00014,2025-05-20,07:01:12,Debit,-7395.99,IMPS,Apollo Pharmacy,New Delhi,Success,Invalid
+TXN000403,ACC00013,2025-01-07,02:14:43,Debit,8996.17,IMPS,Amazon India,Pune,Pending,Valid
+TXN000352,ACC00010,2025-04-19,18:00:43,Debit,37292.63,NEFT,Apollo Pharmacy,Vijayawada,Success,Valid
+TXN000411,ACC00043,2025-11-19,19:47:38,Debit,35208.02,NEFT,IRCTC,Mumbai,Failed,Valid
+TXN000179,ACC00035,2025-06-17,10:45:50,Debit,27157.71,IMPS,Uber India,Vijayawada,Success,Valid
+TXN000042,ACC00006,2025-02-28,02:22:44,Credit,28362.11,UPI,BigBasket,Vijayawada,Success,Valid
+TXN000472,ACC00065,2025-05-14,23:53:18,Debit,6831.83,ATM,Flipkart,Visakhapatnam,Success,Valid
+TXN000458,ACC00056,2025-08-02,22:01:35,Debit,19933.08,IMPS,Flipkart,Mumbai,Success,Valid
+TXN000207,ACC00009,2025-08-27,04:27:39,Debit,11231.56,UPI,Uber India,Visakhapatnam,Success,Valid
+TXN000283,ACC00020,2025-04-05,19:44:18,Debit,1618.69,UPI,Reliance Fresh,Visakhapatnam,Success,Valid
+TXN000359,ACC00024,2025-02-09,04:49:53,Debit,30631.22,UPI,Reliance Fresh,Visakhapatnam,Success,Valid
+TXN000255,ACC00009,2025-07-22,09:15:52,Debit,9883.77,UPI,BookMyShow,Visakhapatnam,Success,Valid
+TXN000491,ACC00059,2025-07-26,00:41:46,Debit,32749.88,ATM,Flipkart,Chennai,Success,Valid
+TXN000005,ACC00049,2025-01-26,20:17:40,Debit,5549.0,ATM,Croma Retail,Mumbai,Failed,Valid
+TXN000257,ACC00039,2025-01-17,10:27:09,Credit,6180.76,IMPS,Salary Credit,Pune,Success,Valid
+TXN000485,ACC00017,2025-03-08,22:22:21,Credit,19363.24,IMPS,IRCTC,Hyderabad,Success,Valid
+TXN000101,ACC00049,2025-10-17,07:28:16,Debit,34455.57,ATM,Croma Retail,Chennai,Success,Valid
+TXN000227,ACC00035,2025-10-07,12:53:57,Debit,21839.69,ATM,BigBasket,New Delhi,Success,Valid
+TXN000461,ACC00006,2025-03-30,07:01:05,Debit,2687.48,UPI,Croma Retail,Mumbai,Pending,Valid
+TXN000214,ACC00010,2025-07-05,20:08:32,Debit,17447.06,IMPS,Zomato,New Delhi,Success,Valid
+TXN000456,ACC00040,2025-01-11,12:18:00,Debit,12687.56,IMPS,DMart,Bengaluru,Failed,Valid
+TXN000172,ACC00002,2025-09-03,23:00:02,Debit,6154.88,IMPS,HPCL Fuel,Visakhapatnam,Success,Valid
+TXN000099,ACC00044,2025-02-01,14:29:44,Debit,43572.49,IMPS,Flipkart,Bengaluru,Success,Valid
+TXN000293,ACC00015,2025-04-28,07:41:50,Credit,41594.75,NEFT,Salary Credit,Visakhapatnam,Success,Valid
+TXN000216,ACC00010,2025-06-23,20:18:36,Debit,6577.6,Card,HPCL Fuel,Hyderabad,Success,Valid
+TXN000062,ACC00015,2025-03-23,11:18:50,Debit,18418.78,ATM,Reliance Fresh,Bengaluru,Success,Valid
+TXN000048,ACC00009,2025-05-30,01:11:18,Debit,31842.32,IMPS,DMart,Bengaluru,Success,Valid
+TXN000033,ACC00016,2025-01-09,03:23:16,Debit,18257.61,ATM,Flipkart,New Delhi,Success,Valid
+TXN000268,ACC00024,2025-11-17,15:33:14,Credit,15564.23,IMPS,Salary Credit,Pune,Success,Valid
+TXN000328,ACC00028,2025-10-31,15:38:22,Credit,9744.35,NEFT,Salary Credit,Bengaluru,Success,Valid
+TXN000201,ACC00014,2025-02-11,01:39:18,Debit,9565.3,Card,Airtel Payments,Hyderabad,Pending,Valid
+TXN000483,ACC00010,2025-09-07,12:06:38,Debit,28589.0,UPI,Apollo Pharmacy,Mumbai,Success,Valid
+TXN000028,ACC00016,2025-11-12,19:35:00,Credit,-32923.08,NEFT,Croma Retail,Pune,Success,Invalid
+TXN000422,ACC00063,2025-02-26,19:09:42,Debit,16874.23,IMPS,Zomato,Bengaluru,Success,Valid
+TXN000231,ACC00033,2025-01-22,10:28:20,Debit,41588.03,NEFT,Apollo Pharmacy,Mumbai,Success,Valid
+TXN000261,ACC00003,2025-09-30,13:48:00,Debit,20782.08,ATM,Flipkart,New Delhi,Success,Valid
+TXN000379,ACC00023,2025-01-16,12:11:50,Credit,2967.85,Card,Salary Credit,Bengaluru,Failed,Valid
+TXN000289,ACC00032,2025-07-01,09:43:58,Credit,43172.47,IMPS,Salary Credit,Chennai,Success,Valid
+TXN000163,ACC00062,2025-08-29,16:19:59,Debit,953.27,ATM,Zomato,Vijayawada,Success,Valid
+TXN000392,ACC00001,2025-08-03,17:54:51,Debit,32053.2,UPI,Amazon India,Visakhapatnam,Success,Valid
+TXN000387,ACC00023,2025-06-09,11:54:59,Debit,20607.9,NEFT,Reliance Fresh,Chennai,Success,Invalid
+TXN000139,ACC00058,2025-05-21,21:31:58,Debit,22879.43,NEFT,Apollo Pharmacy,Mumbai,Success,Valid
+TXN000063,ACC00019,2025-08-25,04:16:36,Debit,41976.12,NEFT,Uber India,New Delhi,Success,Valid
+TXN000136,ACC00004,2025-03-30,21:55:57,Debit,34185.94,UPI,HPCL Fuel,Vijayawada,Failed,Valid
+TXN000129,ACC00029,2025-07-14,19:23:26,Debit,25186.69,NEFT,Reliance Fresh,Bengaluru,Success,Valid
+TXN000477,ACC00061,2025-10-14,06:39:55,Debit,4109.56,NEFT,Airtel Payments,Chennai,Success,Invalid
+TXN000009,ACC00027,2025-05-21,16:00:54,Debit,12929.19,NEFT,BookMyShow,Pune,Success,Valid
+TXN000327,ACC00007,2025-11-24,23:55:54,Credit,33208.74,ATM,Salary Credit,Mumbai,Success,Valid
+TXN000503,ACC00001,2025-11-15,14:30:24,Debit,1282.98,UPI,Swiggy,Hyderabad,Success,Valid
+TXN000065,ACC00049,2025-11-03,18:30:16,Debit,3234.47,IMPS,Croma Retail,Pune,Success,Valid
+TXN000301,ACC00017,2025-07-14,23:04:46,Debit,17594.03,NEFT,BookMyShow,Bengaluru,Success,Valid
+TXN000015,ACC00042,2025-12-09,14:43:14,Debit,21085.82,ATM,Croma Retail,Visakhapatnam,Success,Valid
+TXN000157,ACC00055,2025-03-24,07:16:14,Debit,11325.14,IMPS,Croma Retail,Pune,Success,Valid
+TXN000041,ACC00042,2025-09-03,16:02:13,Debit,43450.84,NEFT,Amazon India,Mumbai,Success,Invalid
+TXN000380,ACC00016,2025-09-12,16:34:23,Debit,22532.49,Card,Swiggy,Vijayawada,Success,Valid
+TXN000497,ACC00016,2025-05-25,04:09:03,Debit,9019.24,ATM,Uber India,New Delhi,Success,Valid
+TXN000437,ACC00044,2025-02-21,12:03:17,Debit,-18476.67,Card,Flipkart,New Delhi,Failed,Invalid
+TXN000217,ACC00006,2025-09-14,01:27:56,Debit,6252.93,NEFT,Swiggy,Mumbai,Success,Valid
+TXN000410,ACC00015,2025-07-16,04:59:47,Credit,39820.9,Card,Salary Credit,Chennai,Success,Valid
+TXN000280,ACC00034,2025-06-01,05:32:56,Debit,10427.84,Card,Apollo Pharmacy,Chennai,Success,Valid
+TXN000471,ACC00017,2025-06-02,03:56:09,Credit,44477.41,NEFT,Salary Credit,New Delhi,Pending,Invalid
+TXN000054,ACC00006,2025-12-11,09:48:45,Debit,34056.47,IMPS,HPCL Fuel,Mumbai,Success,Valid
+TXN000338,ACC00026,2025-01-17,10:00:00,Debit,13061.3,IMPS,Reliance Fresh,Mumbai,Success,Valid
+TXN000237,ACC00040,2025-11-27,02:09:14,Debit,25878.59,Card,Airtel Payments,Visakhapatnam,Success,Valid
+TXN000208,ACC00065,2025-05-29,13:59:11,Credit,38952.31,ATM,Salary Credit,Pune,Pending,Valid
+TXN000213,ACC00022,2025-07-07,14:40:55,Debit,18086.11,Card,Swiggy,Chennai,Success,Valid
+TXN000296,ACC00012,2025-07-16,05:05:43,Debit,33571.0,NEFT,Reliance Fresh,Visakhapatnam,Success,Valid
+TXN000494,ACC00064,2025-01-25,04:12:56,Credit,24672.98,IMPS,Zomato,Vijayawada,Success,Valid
+TXN000252,ACC00001,2025-10-21,19:32:21,Debit,-14832.48,Card,Amazon India,Mumbai,Success,Invalid
+TXN000236,ACC00009,2025-01-12,17:19:10,Credit,43379.74,NEFT,HPCL Fuel,New Delhi,Success,Valid
+TXN000495,ACC00043,2025-04-16,22:56:56,Debit,18997.13,UPI,DMart,New Delhi,Success,Valid
+TXN000304,ACC00044,2025-02-22,00:57:22,Debit,24984.47,Card,Apollo Pharmacy,Pune,Success,Valid
+TXN000351,ACC00010,2025-11-22,13:02:32,Debit,24095.66,ATM,HPCL Fuel,Hyderabad,Success,Valid
+TXN000270,ACC00049,2025-05-04,08:12:16,Debit,31870.2,IMPS,Croma Retail,Visakhapatnam,Success,Valid
+TXN000202,ACC00047,2025-11-13,23:15:53,Debit,40015.96,Card,Uber India,New Delhi,Success,Valid
+TXN000162,ACC00059,2025-03-16,05:00:35,Debit,41291.09,IMPS,DMart,Vijayawada,Success,Valid
+TXN000044,ACC00009,2025-11-07,21:42:15,Debit,23563.51,IMPS,HPCL Fuel,Mumbai,Success,Valid
+TXN000218,ACC00047,2025-09-23,16:38:18,Debit,40201.61,ATM,BigBasket,Pune,Success,Valid
+TXN000402,ACC00059,2025-07-27,16:27:50,Debit,20845.74,ATM,Zomato,Bengaluru,Success,Valid
+TXN000191,ACC00050,2025-09-18,08:09:51,Debit,35663.75,ATM,Flipkart,Mumbai,Success,Valid
+TXN000310,ACC00024,2025-07-22,12:05:44,Credit,19866.01,IMPS,Apollo Pharmacy,Vijayawada,Success,Valid
+TXN000260,ACC00002,2025-04-25,00:07:35,Debit,20888.88,Card,DMart,Hyderabad,Success,Valid
+TXN000106,ACC00052,2025-09-20,21:36:00,Debit,22722.36,Card,Uber India,Visakhapatnam,Success,Valid
+TXN000054,ACC00006,2025-12-11,09:48:45,Debit,34056.47,IMPS,HPCL Fuel,Mumbai,Success,Invalid
+TXN000390,ACC00027,2025-01-04,14:55:44,Debit,24415.38,UPI,Flipkart,Pune,Success,Valid
+TXN000002,ACC00056,2025-05-06,17:17:00,Debit,18708.4,Card,Uber India,Chennai,Success,Valid
+TXN000478,ACC00056,2025-06-07,15:18:32,Debit,11799.11,NEFT,Apollo Pharmacy,Mumbai,Success,Valid
+TXN000360,ACC00045,2025-06-25,04:23:26,Credit,3280.19,IMPS,Uber India,Bengaluru,Success,Valid
+TXN000050,ACC00036,2025-05-17,05:10:00,Debit,7549.93,NEFT,Swiggy,New Delhi,Success,Invalid
+TXN000420,ACC00037,2025-01-11,19:10:02,Credit,41313.54,ATM,Salary Credit,Vijayawada,Success,Valid
+TXN000081,ACC00006,2025-06-26,21:23:34,Debit,-43295.11,NEFT,Airtel Payments,Mumbai,Success,Invalid
+TXN000206,ACC00003,2025-07-24,04:45:39,Debit,25318.14,NEFT,Reliance Fresh,Chennai,Success,Valid
+TXN000035,ACC00001,2025-10-09,12:02:37,Debit,20473.16,NEFT,BookMyShow,New Delhi,Success,Valid
+TXN000431,ACC00056,2025-07-17,15:57:18,Credit,22239.38,IMPS,IRCTC,Pune,Success,Valid
+TXN000264,ACC00033,2025-05-06,01:36:38,Credit,9855.39,UPI,Reliance Fresh,Vijayawada,Success,Valid
+TXN000428,ACC00053,2025-06-19,02:49:58,Debit,44208.85,ATM,Apollo Pharmacy,Bengaluru,Success,Valid
+TXN000455,ACC00039,2025-07-22,12:04:09,Debit,33584.17,NEFT,Swiggy,Pune,Success,Valid
+TXN000511,ACC00001,2025-11-15,14:32:00,Debit,1416.28,UPI,Swiggy,Hyderabad,Success,Valid
+TXN000367,ACC00040,2025-04-16,18:51:00,Debit,17689.62,UPI,BookMyShow,Chennai,Success,Valid
+TXN000092,ACC00060,2025-12-11,09:32:42,Credit,4964.74,ATM,Apollo Pharmacy,Mumbai,Success,Valid
+TXN000340,,2025-10-05,01:30:53,Credit,4698.5,ATM,IRCTC,New Delhi,Success,Incomplete
+TXN000340,,2025-10-05,01:30:53,Credit,4698.5,ATM,IRCTC,New Delhi,Success,Incomplete
+TXN000053,ACC00064,2025-01-14,03:19:30,Debit,37634.54,Card,Airtel Payments,Visakhapatnam,Success,Valid
+TXN000346,ACC00034,2025-07-30,02:09:30,Debit,29549.74,ATM,Croma Retail,Chennai,Success,Valid
+TXN000265,ACC00030,2025-09-15,10:31:54,Debit,41246.23,Card,Croma Retail,Pune,Success,Valid
+TXN000242,ACC00045,2025-04-06,00:30:46,Debit,13346.59,ATM,HPCL Fuel,Vijayawada,Success,Valid
+TXN000014,ACC00046,2025-09-07,07:59:20,Debit,21905.33,IMPS,IRCTC,Pune,Success,Valid
+TXN000316,ACC00056,2025-12-04,05:36:43,Credit,20263.1,Card,Zomato,Mumbai,Success,Valid
+TXN000089,ACC00021,2025-05-12,17:32:36,Debit,39180.82,UPI,BookMyShow,Mumbai,Success,Valid
+TXN000388,ACC00053,2025-05-30,20:31:39,Debit,28060.02,IMPS,BookMyShow,Pune,Success,Valid
+TXN000274,ACC00031,2025-10-28,20:20:49,Debit,9479.12,NEFT,Uber India,New Delhi,Success,Valid
+TXN000167,ACC00020,2025-05-30,15:37:41,Debit,15941.44,Card,BigBasket,Hyderabad,Success,Valid
+TXN000329,,2025-10-23,03:42:16,Debit,14736.72,IMPS,Apollo Pharmacy,Bengaluru,Success,Incomplete
+TXN000153,ACC00033,2025-12-05,12:15:40,Debit,17014.72,ATM,BigBasket,Vijayawada,Pending,Invalid
+TXN000135,ACC00057,2025-06-28,12:46:59,Debit,4715.92,NEFT,Flipkart,Chennai,Success,Valid
+TXN000307,ACC00007,2025-06-04,09:46:20,Credit,7607.61,NEFT,Salary Credit,Hyderabad,Success,Valid
+TXN000174,ACC00063,2025-06-08,18:45:52,Credit,21355.65,UPI,Reliance Fresh,Chennai,Success,Invalid
+TXN000320,ACC00059,2025-08-17,13:37:16,Credit,26527.69,Card,Airtel Payments,Vijayawada,Success,Valid
+TXN000244,ACC00047,2025-04-05,05:07:10,Credit,11237.31,NEFT,Salary Credit,Hyderabad,Success,Valid
+TXN000055,ACC00022,2025-05-23,06:36:28,Credit,43610.58,IMPS,Uber India,Pune,Success,Valid
+TXN000364,ACC00029,2025-04-22,03:09:22,Debit,33884.81,Card,Amazon India,Hyderabad,Success,Valid
+TXN000051,ACC00013,2025-08-13,04:31:39,Credit,18172.63,NEFT,BookMyShow,Mumbai,Success,Invalid
+TXN000493,ACC00007,2025-11-24,09:18:46,Debit,44761.14,UPI,BigBasket,Visakhapatnam,Pending,Valid
+TXN000175,ACC00060,2025-05-27,12:59:00,Debit,29542.34,NEFT,Croma Retail,Bengaluru,Success,Valid
+TXN000446,ACC00017,2025-09-25,15:14:30,Credit,-21484.18,UPI,Flipkart,Hyderabad,Success,Invalid
+TXN000190,ACC00036,2025-02-03,20:01:29,Debit,38326.16,ATM,DMart,Pune,Success,Valid
+TXN000215,ACC00043,2025-11-16,22:14:50,Debit,43881.22,IMPS,Amazon India,Pune,Pending,Valid
+TXN000464,ACC00057,2025-04-01,17:16:44,Debit,7441.76,NEFT,Apollo Pharmacy,Bengaluru,Failed,Valid
+TXN000188,ACC00015,2025-11-10,10:23:51,Credit,6194.21,UPI,Salary Credit,Mumbai,Success,Valid
+TXN000476,ACC00048,2025-12-03,20:19:30,Debit,4482.38,ATM,DMart,New Delhi,Success,Valid
+TXN000170,ACC00052,2025-01-09,13:00:00,Debit,10926.55,UPI,Apollo Pharmacy,Pune,Success,Valid
+TXN000059,ACC00017,2025-12-03,19:45:00,Credit,23377.93,Card,Flipkart,Mumbai,Success,Valid
+TXN000475,ACC00043,2025-06-25,08:05:45,Credit,16196.52,NEFT,Airtel Payments,Vijayawada,Success,Valid
+TXN000049,ACC00030,2025-04-30,09:37:55,Debit,5253.46,ATM,IRCTC,Vijayawada,Failed,Valid
+TXN000345,ACC00053,2025-05-29,20:51:09,Debit,23197.23,UPI,Croma Retail,Vijayawada,Success,Valid
+TXN000236,ACC00009,2025-01-12,17:19:10,Credit,43379.74,NEFT,HPCL Fuel,New Delhi,Success,Invalid
+TXN000253,ACC00039,2025-03-01,07:28:42,Credit,23015.85,UPI,Salary Credit,Mumbai,Success,Valid
+TXN000022,ACC00003,2025-08-27,09:19:46,Debit,27304.58,UPI,Amazon India,Vijayawada,Success,Valid
+TXN000314,ACC00059,2025-12-16,20:01:42,Debit,-20826.84,ATM,BookMyShow,Mumbai,Success,Invalid
+TXN000460,ACC00034,2025-09-17,14:41:12,Debit,38323.16,Card,HPCL Fuel,Visakhapatnam,Success,Valid
+TXN000161,ACC00021,2025-02-11,13:39:00,Debit,14408.95,UPI,Swiggy,Pune,Failed,Valid
+TXN000277,ACC00001,2025-08-27,19:25:46,Debit,11844.12,Card,DMart,Mumbai,Success,Valid
+TXN000444,ACC00034,2025-10-16,02:14:39,Debit,31371.55,UPI,HPCL Fuel,Bengaluru,Success,Valid
+TXN000192,ACC00057,2025-01-14,13:08:23,Debit,36184.41,Card,Uber India,Vijayawada,Success,Valid
+TXN000386,ACC00045,2025-04-25,18:46:43,Debit,3194.8,IMPS,IRCTC,New Delhi,Success,Valid
+TXN000414,ACC00061,2025-08-30,19:16:33,Debit,26321.1,ATM,HPCL Fuel,Vijayawada,Success,Valid
+TXN000492,ACC00036,2025-01-12,21:28:12,Debit,16559.96,UPI,Zomato,Hyderabad,Success,Valid
+TXN000344,ACC00006,2025-10-19,12:46:00,Debit,24290.71,NEFT,BigBasket,New Delhi,Success,Valid
+TXN000309,ACC00060,2025-11-01,22:27:08,Debit,4903.06,NEFT,Uber India,Visakhapatnam,Success,Valid
+TXN000131,ACC00061,2025-10-21,14:43:28,Credit,18285.95,NEFT,Salary Credit,Vijayawada,Success,Valid
+TXN000100,ACC00036,2025-12-06,07:43:21,Debit,35427.08,ATM,Swiggy,Vijayawada,Success,Valid
+TXN000373,,2025-05-23,03:02:37,Debit,23057.58,ATM,Zomato,Vijayawada,Success,Incomplete
+TXN000088,ACC00007,2025-03-09,19:38:21,Debit,22630.58,NEFT,Reliance Fresh,Vijayawada,Success,Valid
+TXN000459,ACC00063,2025-09-22,13:36:49,Debit,35637.92,UPI,Reliance Fresh,New Delhi,Success,Valid
+TXN000331,ACC00050,2025-06-28,12:48:55,Credit,30344.14,NEFT,Croma Retail,Bengaluru,Success,Valid
+TXN000215,ACC00043,2025-11-16,22:14:50,Debit,43881.22,IMPS,Amazon India,Pune,Pending,Invalid
+TXN000467,ACC00003,2025-12-16,00:19:26,Credit,7876.71,UPI,Airtel Payments,Chennai,Success,Valid
+TXN000122,ACC00047,2025-08-03,16:31:00,Debit,16715.38,NEFT,Amazon India,Bengaluru,Success,Valid
+TXN000021,ACC00009,2025-01-11,22:37:19,Debit,9999999.99,UPI,Flipkart,Chennai,Failed,Valid
+TXN000072,ACC00024,2025-07-29,23:50:23,Debit,21180.13,NEFT,Zomato,Pune,Success,Valid
+TXN000107,ACC00044,2025-12-04,18:59:07,Debit,28986.0,UPI,Uber India,Visakhapatnam,Success,Valid
+TXN000271,ACC00008,2025-10-15,15:01:30,Credit,17540.02,NEFT,Amazon India,Chennai,Success,Valid
+TXN000436,ACC00015,2025-01-16,15:42:14,Debit,40049.92,ATM,BigBasket,Visakhapatnam,Failed,Valid
+TXN000103,ACC00024,2025-03-16,04:43:58,Debit,7934.92,UPI,HPCL Fuel,Vijayawada,Success,Valid

@@ -1,0 +1,66 @@
+account_id,customer_id,account_type,branch_name,account_open_date,account_status,available_balance
+ACC00001,CUST0001,Savings,Madhapur Branch,2022-02-23,Active,19191.67
+ACC00002,CUST0001,Savings,Banjara Hills Branch,2022-02-23,Active,184317.36
+ACC00003,CUST0002,Savings,Indiranagar Branch,2022-09-10,Inactive,166638.95
+ACC00004,CUST0002,Current,Indiranagar Branch,2022-09-16,Active,134280.08
+ACC00005,CUST0003,Savings,MVP Colony Branch,05/03/2023,Active,179672.5
+ACC00006,CUST0004,Current,Madhapur Branch,2022-02-21,Blocked,225405.45
+ACC00007,CUST0005,Savings,Indiranagar Branch,2023-06-09,Active,87830.96
+ACC00008,CUST0006,Savings,MVP Colony Branch,2022-07-30,Active,22393.31
+ACC00009,CUST0007,Savings,MVP Colony Branch,2023-03-13,Active,215610.67
+ACC00010,CUST0008,Current,Connaught Place Branch,2022-10-19,Blocked,57488.02
+ACC00011,CUST0009,Savings,Whitefield Branch,2024-01-14,Active,197231.76
+ACC00012,CUST0010,Savings,T Nagar Branch,2022-06-15,Active,166450.77
+ACC00013,CUST0010,Current,T Nagar Branch,2022-06-20,Active,119421.04
+ACC00014,CUST0011,Savings,Banjara Hills Branch,2022-04-26,Active,103642.21
+ACC00015,CUST0011,Savings,Banjara Hills Branch,2022-04-15,Inactive,51939.57
+ACC00016,CUST0012,Savings,Andheri West Branch,2024-05-21,Active,73243.56
+ACC00017,CUST0013,Current,T Nagar Branch,2024-05-05,Active,202965.45
+ACC00018,CUST0014,Savings,MVP Colony Branch,2022-05-11,Active,242404.08
+ACC00019,,Savings,MVP Colony Branch,2022-06-06,Active,104571.44
+ACC00020,CUST0015,Savings,MVP Colony Branch,2022-11-24,Active,45336.09
+ACC00021,CUST0016,Current,Connaught Place Branch,2024-07-07,Active,74886.06
+ACC00022,CUST0017,Savings,Connaught Place Branch,2022-08-08,Active,51524.98
+ACC00023,CUST9999,Current,Banjara Hills Branch,2023-11-10,Active,19005.49
+ACC00024,CUST0019,Savings,Banjara Hills Branch,2024-06-10,Active,240390.83
+ACC00025,CUST0020,Savings,Hinjewadi Branch,2022-10-17,Active,170427.08
+ACC00026,CUST0021,Savings,Unknown Branch,2022-06-19,Active,156748.47
+ACC00027,CUST0022,Current,Whitefield Branch,2023-12-06,Active,55043.5
+ACC00028,CUST0023,Current,Madhapur Branch,2023-09-23,Active,37065.18
+ACC00029,CUST0023,Current,Madhapur Branch,2023-10-06,Active,82463.41
+ACC00030,CUST0024,Current,MVP Colony Branch,2024-01-19,Active,157184.02
+ACC00031,CUST0024,Savings,MVP Colony Branch,2024-02-04,Active,136720.43
+ACC00032,CUST0025,Savings,Benz Circle Branch,2023-01-28,Active,220421.21
+ACC00033,CUST0026,Current,MVP Colony Branch,2022-08-18,Active,154861.05
+ACC00034,CUST0027,Current,Banjara Hills Branch,2022-09-12,Active,233280.23
+ACC00035,CUST0027,Current,Banjara Hills Branch,2022-08-26,Active,33280.02
+ACC00036,CUST0028,Current,Andheri West Branch,2023-03-04,Active,74030.29
+ACC00037,CUST0029,Current,Indiranagar Branch,2024-08-03,Active,128825.22
+ACC00038,CUST0030,Savings,Indiranagar Branch,2023-12-02,Active,160399.69
+ACC00039,CUST0031,Current,Benz Circle Branch,2022-05-28,Active,193924.21
+ACC00040,CUST0031,Savings,Benz Circle Branch,2022-06-16,Active,186601.57
+ACC00041,CUST0032,Savings,Indiranagar Branch,2024-02-15,Active,23434.75
+ACC00042,CUST0033,Savings,T Nagar Branch,2024-03-03,Active,209475.78
+ACC00043,CUST0033,Current,T Nagar Branch,2024-02-22,Active,36224.15
+ACC00044,CUST0034,Current,Connaught Place Branch,2023-03-13,Active,56468.75
+ACC00045,CUST0035,Current,Whitefield Branch,2023-06-09,Active,243590.07
+ACC00046,CUST0036,Savings,Banjara Hills Branch,2024-06-29,Active,244170.48
+ACC00047,CUST0036,Current,Banjara Hills Branch,2024-06-25,Active,11072.66
+ACC00048,CUST0037,Savings,Whitefield Branch,2024-04-01,Active,70367.4
+ACC00049,CUST0037,Current,Indiranagar Branch,2024-04-16,Active,218680.86
+ACC00050,CUST0038,Current,Connaught Place Branch,2022-03-14,Active,90666.31
+ACC00051,CUST0038,Savings,Connaught Place Branch,2022-04-02,Active,10797.79
+ACC00052,CUST0039,Savings,Connaught Place Branch,2023-05-05,Active,241887.83
+ACC00053,CUST0040,Current,MVP Colony Branch,2024-06-20,Active,235113.1
+ACC00054,CUST0041,Current,Banjara Hills Branch,2023-12-08,Active,14373.01
+ACC00055,CUST0042,Current,T Nagar Branch,2024-03-09,Active,153521.17
+ACC00056,CUST0043,Current,Banjara Hills Branch,2022-11-09,Active,15874.7
+ACC00057,CUST0044,Current,Benz Circle Branch,2022-01-20,Active,110667.86
+ACC00058,CUST0045,Current,MVP Colony Branch,2024-03-20,Active,167529.93
+ACC00059,CUST0045,Current,MVP Colony Branch,2024-02-23,Active,168388.76
+ACC00060,CUST0046,Savings,Madhapur Branch,2024-07-02,Active,52000.82
+ACC00061,CUST0047,Current,MVP Colony Branch,2023-09-28,Active,104488.42
+ACC00062,CUST0048,Savings,Andheri West Branch,2024-02-29,Active,110322.6
+ACC00063,CUST0048,Current,Andheri West Branch,2024-03-09,Active,113237.57
+ACC00064,CUST0049,Savings,MVP Colony Branch,2024-08-14,Active,166418.43
+ACC00065,CUST0050,Savings,Andheri West Branch,2023-06-06,Active,205513.75

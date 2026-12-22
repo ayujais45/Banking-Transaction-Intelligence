@@ -1,0 +1,5 @@
+record_category,record_count,percentage
+Valid,478,89.85
+Invalid,45,8.46
+Incomplete,9,1.69
+Total,532,100.0

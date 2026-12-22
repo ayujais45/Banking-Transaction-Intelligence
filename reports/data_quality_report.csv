@@ -1,0 +1,9 @@
+quality_check,records_checked,issue_count,status
+Duplicate transaction records,532,20,Issues Found
+Missing or invalid transaction account references,532,16,Issues Found
+Missing or invalid account customer references,65,2,Issues Found
+Missing or non-numeric transaction amounts,532,0,Passed
+Zero or negative transaction amounts,532,19,Issues Found
+Invalid transaction types,532,0,Passed
+Invalid transaction dates,532,0,Passed
+Invalid transaction times,532,0,Passed

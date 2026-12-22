@@ -1,0 +1,11 @@
+branch_id,branch_name,city,state,branch_manager
+BR001,Banjara Hills Branch,Hyd,Telangana,Srinivas Rao
+BR002,Madhapur Branch,Hyderabad,Telangana,Kavitha Reddy
+BR003,Indiranagar Branch,Bangalore,Karnataka,Raghavendra Murthy
+BR004,Whitefield Branch,Bengaluru,Karnataka,Shruti Nair
+BR005,T Nagar Branch,Chennai,TN,Subramanian Iyer
+BR006,Andheri W. Branch,Mumbai,Maharashtra,Deshmukh Kulkarni
+BR007,Hinjewadi Branch,Pune,Maharashtra,Neha Joshi
+BR008,Benz Circle Branch,Vijayawada,Andhra Pradesh,Prasad Naidu
+BR009,MVP Colony Branch,Visakhapatnam,Andhra Pradesh,Sujatha Devi
+BR010,Connaught Place Branch,New Delhi,Delhi,Amitabh Verma

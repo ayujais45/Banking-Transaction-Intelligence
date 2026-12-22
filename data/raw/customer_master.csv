@@ -1,0 +1,51 @@
+customer_id,customer_name,email,phone_number,city,state,registration_date
+CUST0001,Nivas,nivas1@example.com,+91-9429946048,Hyderabad,Telangana,2022-01-26
+CUST0002,Sunny,sunny2@example.com,+91-7457223434,Hyd,Karnataka,2022-08-17
+CUST0003,Bunny,bunny3@example.com,+91-8934965302,Visakhapatnam,Andhra Pradesh,2022-03-31
+CUST0004,Chaitanya,chaitanya4@example.com,+91-7307038657,Hyderabad,Telangana,15/08/2023
+CUST0005,Ayushi,ayushi5@example.com,+91-8972613478,Bangalore,Karnataka,2023-06-02
+CUST0006,Navdeep,navdeep6@example.com,+91-9346295181,Visakhapatnam,Andhra Pradesh,2022-07-23
+CUST0007,Kaushik,kaushik7@example.com,+91-7722368878,Visakhapatnam,Andhra Pradesh,2023-03-06
+CUST0008,Pallavi,pallavi8@example.com,+91-9652310851,New Delhi,AP,2022-10-12
+CUST0009,Gilla,gilla9@example.com,+91-8384854597,Bengaluru,Karnataka,20-Nov-2022
+CUST0010,Sujji,sujji10@example.com,+91-7705554118,Chennai,Tamil Nadu,2022-06-09
+CUST0011,Anji,,+91-8244922676,Hyderabad,Telangana,2022-04-05
+CUST0012,Tara,tara12@example.com,+91-8127089131,Mumbai,Maharashtra,2024-05-17
+CUST0013,Ramesh,ramesh13@example.com,98765,Chennai,Tamil Nadu,2024-04-06
+CUST0014,Kommu,kommu14@example.com,+91-8240320328,Visakhapatnam,Andhra Pradesh,2022-05-08
+CUST0015,Srikanth,srikanth15@example.com,+91-9717792397,Visakhapatnam,Andhra Pradesh,2022-10-28
+CUST0016,laddu  ,laddu16@example.com,+91-9823657400,New Delhi,Delhi,2024-06-25
+CUST0017,Chinnari,chinnari17@example.com,+91-9308719116,New Delhi,Delhi,2022-07-16
+CUST0018,Kumar,kumar18@example.com,+91-7746747930,Hyderabad,Telangana,2023-11-09
+CUST0019,Shanti,shanti19@example.com,+91-7762823238,Hyderabad,Telangana,2024-05-25
+CUST0020,Ramakrishna,ramakrishna20@example.com,+91-8485793320,Pune,Maharashtra,2022-10-12
+CUST0021,Sarojamma,sarojamma21@example.com,+91-8213056566,Mumbai,Maharashtra,2022-06-16
+CUST0022,Kalavathi,kalavathi22@example.com,+91-7874899593,Bengaluru,Karnataka,2023-11-18
+CUST0023,Manaschina,manaschina23@example.com,+91-9080632431,Hyderabad,Telangana,2023-09-16
+CUST0024,Ramprasad,ramprasad24@example.com,+91-7802131417,Visakhapatnam,Andhra Pradesh,2024-01-17
+CUST0025,Danvith,danvith25@example.com,+91-7884593886,Vijayawada,Andhra Pradesh,2023-01-24
+CUST0026,Danvik,danvik26@example.com,+91-9243352504,Visakhapatnam,Andhra Pradesh,2022-08-13
+CUST0027,Jaya,jaya27@example.com,+91-9692814207,Hyderabad,Telangana,2022-08-23
+CUST0028,Karthik,karthik28@example.com,+91-7877318675,Mumbai,Maharashtra,2023-02-15
+CUST0029,Divya,divya29@example.com,+91-8858551245,Bengaluru,Karnataka,2024-07-24
+CUST0030,Sandeep,sandeep30@example.com,+91-8635861856,Bengaluru,Karnataka,2023-11-03
+CUST0031,Meghana,meghana31@example.com,+91-7867928301,Vijayawada,Andhra Pradesh,2022-05-27
+CUST0032,Praveen,praveen32@example.com,+91-8839480644,Bengaluru,Karnataka,2024-02-02
+CUST0033,Lakshmi,lakshmi33@example.com,+91-8915566155,Chennai,Tamil Nadu,2024-02-04
+CUST0034,Suresh,suresh34@example.com,+91-8186138746,New Delhi,Delhi,2023-02-13
+CUST0035,Ananya,ananya35@example.com,+91-8617121915,Bengaluru,Karnataka,2023-06-06
+CUST0036,Vikram,vikram36@example.com,+91-7359230033,Hyderabad,Telangana,2024-05-31
+CUST0037,Deepika,deepika37@example.com,+91-9229865333,Bengaluru,Karnataka,2024-03-22
+CUST0038,Harsha,harsha38@example.com,+91-8260860019,New Delhi,Delhi,2022-03-07
+CUST0039,Niharika,niharika39@example.com,+91-8733842953,New Delhi,Delhi,2023-04-25
+CUST0040,Manoj,manoj40@example.com,+91-7037699166,Visakhapatnam,Andhra Pradesh,2024-05-31
+CUST0041,Swathi,swathi41@example.com,+91-9899280381,Hyderabad,Telangana,2023-11-30
+CUST0042,Venkatesh,venkatesh42@example.com,+91-9100354587,Chennai,Tamil Nadu,2024-02-27
+CUST0043,Bhavani,bhavani43@example.com,+91-8424630730,Hyderabad,Telangana,2022-10-28
+CUST0044,Rajesh,rajesh44@example.com,+91-9366144522,Vijayawada,Andhra Pradesh,2022-01-04
+CUST0045,Priya,priya45@example.com,+91-7585476542,Visakhapatnam,Andhra Pradesh,2024-02-20
+CUST0046,Mahesh,mahesh46@example.com,+91-9048949117,Hyderabad,Telangana,2024-06-10
+CUST0047,Sneha,sneha47@example.com,+91-7651730032,Visakhapatnam,Andhra Pradesh,2023-09-16
+CUST0048,Kiran,kiran48@example.com,+91-7529380697,Mumbai,Maharashtra,2024-02-20
+CUST0049,Padma,padma49@example.com,+91-7001888504,Visakhapatnam,Andhra Pradesh,2024-07-29
+CUST0050,Arjun,arjun50@example.com,+91-7063824662,Mumbai,Maharashtra,2023-05-16
