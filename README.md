@@ -198,19 +198,7 @@ Open the terminal in the project directory and execute:
 python -m pip install pandas
 ```
 
-### Run Mission 01
-
-Execute the Python scripts in the following order:
-
-```bash
-python mission_01_python_etl/01_data_import.py
-python mission_01_python_etl/02_data_exploration.py
-python mission_01_python_etl/03_data_cleaning.py
-python mission_01_python_etl/04_data_validation.py
-python mission_01_python_etl/07_transaction_validation.py
-python mission_01_python_etl/05_data_classification.py
-python mission_01_python_etl/06_processing_summary.py
-```
+### Run Missions
 
 Refer to `documentation/execution_guide.md` for execution instructions and the remaining mission workflows.
 
